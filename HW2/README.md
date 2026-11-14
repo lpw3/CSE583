@@ -1,0 +1,1 @@
+For this homework, I did not use an AI assist. When I got stuck, I retook the lesson and one time asked for a solution before re-doing the level.
